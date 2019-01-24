@@ -25,4 +25,4 @@ Thanks for enjoying this overlay.  I may update it again in the future when I ne
 However, if you'd like to send me some bones to buy a drink or something, I'll include a paypal link here.  Just scan the QR below.
 
 
-![PayPal donate QR](https://www.dropbox.com/s/umvv4jsnxt5t9dn/QR%20Code.png)
+![PayPal donate QR](https://dl.dropboxusercontent.com/g/umvv4jsnxt5t9dn/QR%20Code.png)
