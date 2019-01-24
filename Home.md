@@ -1,6 +1,9 @@
 # About
 
-This is an overlay for your streams.  It adds some realism to your roleplay "camera".
+This is an overlay for your streams.  It adds some realism to your roleplay "camera".  Here's what it looks like.
+
+
+![Overlay Example](https://image.prntscr.com/image/UhIE_1fJT1qFbFlBDAktpg.png)
 
 # Install
 
